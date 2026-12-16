@@ -48,12 +48,4 @@ Backend - http://localhost:8180
 
 [API Collection](./backend/Banking%20Portal.postman_collection.json)
 
-## Credits
 
-Based on the original Banking Portal project by abhi9720.
-
-- https://github.com/abhi9720/BankingPortal-API
-- https://github.com/abhi9720/BankingPortal-UI
-- https://github.com/abhi9720/BankingPortal-API/wiki
-
-Original license and copyright notices are retained.
