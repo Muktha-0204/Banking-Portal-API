@@ -1,5 +1,5 @@
 # Banking-Portal-API
-# Banking Management System
+
 
 A full-stack banking application supporting user account
 management, authentication and financial transactions.
